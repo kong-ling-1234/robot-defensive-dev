@@ -1,0 +1,10 @@
+0 arm
+5 cmd a
+6 send a
+104 send a
+105 tick
+120 clear
+130 arm
+135 cmd b
+136 send b
+140 end
