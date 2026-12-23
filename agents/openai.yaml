@@ -1,0 +1,13 @@
+interface:
+  display_name: 机器人软件开发与防御性编程
+  short_description: 主动运行机器人测试，监控运动数据，根据实测偏差修复代码并复测
+  default_prompt: 使用 $robot-defensive-dev 在已授权范围内启动运动测试，记录目标与实际反馈，定位偏差、修改代码并复测。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
